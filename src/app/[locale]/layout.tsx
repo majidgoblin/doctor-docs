@@ -45,9 +45,17 @@ export default async function LocaleLayout({
   setRequestLocale(locale);
   const messages = await getMessages();
 
+  const isRtl = locale === "ar" || locale === "fa";
+
   return (
     <NextIntlClientProvider locale={locale} messages={messages}>
-      <div dir={locale === "ar" || locale === "fa" ? "rtl" : "ltr"}>{children}</div>
+      <div
+        dir={isRtl ? "rtl" : "ltr"}
+        lang={locale}
+        className={isRtl ? "rtl-font" : "ltr-font"}
+      >
+        {children}
+      </div>
     </NextIntlClientProvider>
   );
 }

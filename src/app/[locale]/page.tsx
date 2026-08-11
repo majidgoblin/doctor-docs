@@ -50,12 +50,12 @@ export default async function LocalePage({
 
   return (
     <main className="min-h-screen w-full bg-[#eef2f6] px-4 py-8 text-slate-800 md:px-6">
-      <div className="mx-auto w-full max-w-[360px]">
-        <div className="mb-6 rounded-[28px] bg-white px-4 py-5 shadow-[0_10px_30px_rgba(7,68,109,0.08)] ring-1 ring-dark/20">
-          <p className="text-[10px] font-semibold uppercase tracking-[0.28em] text-primary">Doctor Docs</p>
-          <h1 className="mt-3 text-[1.8rem] font-extrabold leading-tight text-secondary md:text-[2rem]">
+      <div className="mx-auto w-full text-center max-w-[360px]">
+        <div className="mb-6 rounded-[28px] bg-white  px-4 py-5 shadow-[0_10px_30px_rgba(7,68,109,0.08)] ring-1 ring-dark/20">
+          <p className="text-[10px] mb-3 font-semibold uppercase tracking-[0.28em] text-primary">Doctor Docs</p>
+          <span className="mt-3 text-xl font-extrabold leading-tight text-secondary md:text-[2rem]">
             {t("title", { doctorName })}
-          </h1>
+          </span>
         </div>
 
         <div className="grid grid-cols-2 gap-3">
