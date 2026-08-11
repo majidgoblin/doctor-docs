@@ -1,0 +1,19 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "contact": "Contact",
+    "language": "Language"
+  },
+  "home": {
+    "title": "Welcome to the clinic system {doctorName}",
+    "subtitle": "A modern care coordination platform for patients and providers.",
+    "cta": "Explore services",
+    "cards": {
+      "notices": "Notices",
+      "book": "Book",
+      "docs": "Docs",
+      "dashboard": "Dashboard"
+    }
+  }
+}
