@@ -9,6 +9,11 @@
     "title": "Welcome to the clinic system {doctorName}",
     "subtitle": "A modern care coordination platform for patients and providers.",
     "cta": "Explore services",
+    "information":{
+      "address": "Address",  
+      "availability": "Availability",
+      "phone": "Phone"
+    },
     "cards": {
       "notices": "Notices",
       "book": "Book",

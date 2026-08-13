@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
+import Header from "@/components/Header";
 
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "/doctor-docs";
 
@@ -54,6 +55,7 @@ export default async function LocaleLayout({
         lang={locale}
         className={isRtl ? "rtl-font" : "ltr-font"}
       >
+        <Header />
         {children}
       </div>
     </NextIntlClientProvider>

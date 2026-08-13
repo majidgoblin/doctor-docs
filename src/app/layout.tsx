@@ -44,7 +44,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full bg-[#e5e7eb] text-slate-800">
-        <div className="mx-auto flex min-h-screen w-full max-w-[430px] flex-col bg-[#f3f4f6] shadow-[0_0_0_1px_rgba(15,23,42,0.04),0_24px_80px_rgba(15,23,42,0.08)]">
+        <div className="mx-auto flex min-h-screen w-full max-w-[390px] flex-col bg-[#f3f4f6] shadow-[0_0_0_1px_rgba(15,23,42,0.04),0_24px_80px_rgba(15,23,42,0.08)]">
           <ServiceWorkerRegistration />
           {children}
         </div>
