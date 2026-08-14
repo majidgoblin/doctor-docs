@@ -11,6 +11,7 @@ import {
 import enMessages from "@/messages/en.json";
 import arMessages from "@/messages/ar.json";
 import faMessages from "@/messages/fa.json";
+import Link from "next/link";
 
 const icons = {
   notices: IoNotificationsOutline,
@@ -59,14 +60,14 @@ export default async function LocalePage({
   };
 
   const cards = [
-    { key: "notices", Icon: icons.notices },
-    { key: "book", Icon: icons.book },
-    { key: "docs", Icon: icons.docs },
-    { key: "dashboard", Icon: icons.dashboard },
+    { key: "notices", Icon: icons.notices,link:"" },
+    { key: "book", Icon: icons.book,link:"" },
+    { key: "docs", Icon: icons.docs,link:"docs" },
+    { key: "dashboard", Icon: icons.dashboard,link:"" },
   ];
 
   return (
-    <main className="min-h-screen w-full bg-[#eef2f6] px-2 py-6 text-slate-800">
+    <main className=" w-full bg-[#eef2f6] px-2 py-6 text-slate-800">
       <div className="mx-auto w-full max-w-[340px] text-center">
         <div className="mb-5 rounded-[24px] bg-white px-3 py-4 shadow-[0_10px_30px_rgba(7,68,109,0.08)] ring-1 ring-dark/20">
           <p className="mb-2 text-[9px] font-semibold uppercase tracking-[0.22em] text-primary">
@@ -78,8 +79,9 @@ export default async function LocalePage({
         </div>
 
         <div className="grid grid-cols-2 gap-2.5">
-          {cards.map(({ key, Icon }) => (
-            <div
+          {cards.map(({ key,link, Icon }) => (
+            <Link
+            href={link}
               key={key}
               className="group flex min-h-[128px] flex-col items-center justify-center rounded-[18px] border border-dark/10 bg-white p-2.5 text-center shadow-[0_8px_22px_rgba(7,68,109,0.06)] transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_14px_28px_rgba(0,119,182,0.12)]"
             >
@@ -92,7 +94,7 @@ export default async function LocalePage({
               <span className="text-[14px] font-bold tracking-[-0.02em] text-slate-800">
                 {labels[key as keyof typeof labels]}
               </span>
-            </div>
+            </Link>
           ))}
         </div>
 

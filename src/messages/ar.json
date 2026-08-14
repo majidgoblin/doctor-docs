@@ -20,5 +20,14 @@
       "docs": "إرسال المستندات",
       "dashboard": "لوحة التحكم"
     }
+  },
+  "chat": {
+    "placeholder": "اكتب رسالتك...",
+    "send": "إرسال",
+    "attach": "إرفاق",
+    "noMassage": "لا توجد رسائل",
+    "attachmentPreview": {
+      "remove": "إزالة"
+    }
   }
 }

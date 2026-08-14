@@ -18,7 +18,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Doctor Docs",
   description: "A modern care coordination platform for patients and providers.",
-  manifest: `${basePath}/manifest.webmanifest`,
+  manifest: "/manifest.webmanifest",
   applicationName: "Doctor Docs",
   appleWebApp: {
     capable: true,

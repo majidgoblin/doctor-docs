@@ -20,5 +20,14 @@
       "docs": "Send Docs",
       "dashboard": "Dashboard"
     }
+  },
+  "chat":{
+    "placeholder": "Type your message...",
+    "send": "Send",
+    "attach": "Attach",
+    "noMassage": "No messages",
+    "attachmentPreview": {
+      "remove": "Remove"
+    }
   }
 }

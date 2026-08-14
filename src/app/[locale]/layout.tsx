@@ -21,7 +21,7 @@ export async function generateMetadata({
   return {
     title: "Doctor Docs",
     description: "A modern care coordination platform for patients and providers.",
-    manifest: `${basePath}/manifest.webmanifest`,
+   manifest: "/manifest.webmanifest",
     applicationName: "Doctor Docs",
     icons: [
       { rel: "icon", url: `${basePath}/icon-192.png` },

@@ -1,8 +1,11 @@
+"use client"
+import ChatBox from "@/components/chat/chatBox"
+
 const Docs=()=>{
     return(
-        <div>
-          
-        </div>
+         <div className="flex  items-center justify-center bg-gray-50 p-4">
+      <ChatBox />
+    </div>
     )
 }
 
