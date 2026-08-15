@@ -61,9 +61,9 @@ export default async function LocalePage({
 
   const cards = [
     { key: "notices", Icon: icons.notices,link:"" },
-    { key: "book", Icon: icons.book,link:"" },
+    { key: "book", Icon: icons.book, link: "booking" },
     { key: "docs", Icon: icons.docs,link:"docs" },
-    { key: "dashboard", Icon: icons.dashboard,link:"" },
+    { key: "dashboard", Icon: icons.dashboard,link:"dashboard" },
   ];
 
   return (

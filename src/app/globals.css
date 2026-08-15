@@ -73,3 +73,72 @@ button,
 a {
   transition: all 0.2s ease;
 }
+
+.booking-calendar .rdp-root {
+  --rdp-accent-color: #0077b6;
+  --rdp-accent-background-color: rgba(0, 119, 182, 0.1);
+  --rdp-day-height: 36px;
+  --rdp-day-width: 36px;
+  --rdp-day_button-height: 32px;
+  --rdp-day_button-width: 32px;
+  --rdp-nav-height: 2rem;
+  width: 100%;
+}
+
+.booking-calendar .rdp-months {
+  width: 100%;
+  max-width: 100%;
+}
+
+.booking-calendar .booking-calendar-month {
+  display: grid;
+  grid-template-columns: 1.75rem minmax(0, 1fr) 1.75rem;
+  grid-template-rows: auto auto;
+  align-items: center;
+  column-gap: 0.25rem;
+  row-gap: 0.5rem;
+  width: 100%;
+}
+
+.booking-calendar .rdp-button_previous,
+.booking-calendar .rdp-button_next {
+  position: static !important;
+  inset: auto !important;
+  top: auto !important;
+  height: 1.75rem !important;
+  width: 1.75rem !important;
+  margin: 0 !important;
+}
+
+.booking-calendar .rdp-button_previous {
+  grid-column: 1;
+  grid-row: 1;
+  justify-self: start;
+}
+
+.booking-calendar .rdp-month_caption {
+  grid-column: 2;
+  grid-row: 1;
+  height: auto !important;
+  min-height: 0;
+  margin: 0 !important;
+}
+
+.booking-calendar .rdp-button_next {
+  grid-column: 3;
+  grid-row: 1;
+  justify-self: end;
+}
+
+.booking-calendar .rdp-month_grid {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  table-layout: fixed;
+}
+
+.booking-calendar .rdp-weekday,
+.booking-calendar .rdp-day {
+  width: calc(100% / 7);
+}
+
+

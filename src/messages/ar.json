@@ -21,6 +21,13 @@
       "dashboard": "لوحة التحكم"
     }
   },
+  "booking": {
+    "title": "حجز موعد",
+    "subtitle": "اختر التاريخ والوقت المناسبين",
+    "selectDate": "اختر التاريخ",
+    "selectTime": "اختر الوقت",
+    "selectedSlot": "الموعد المحدد"
+  },
   "chat": {
     "placeholder": "اكتب رسالتك...",
     "send": "إرسال",

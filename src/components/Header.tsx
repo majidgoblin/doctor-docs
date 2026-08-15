@@ -6,6 +6,7 @@ import { usePathname, useRouter } from '@/i18n/navigation';
 const localeOptions = [
   { value: 'fa', label: 'فارسی' },
   { value: 'ar', label: 'العربية' },
+  { value: 'en', label: 'English' },
 ];
 
 export default function Header() {
@@ -34,7 +35,7 @@ export default function Header() {
 
           <select
             id="locale-select"
-            value={locale === 'en' ? 'fa' : locale}
+            value={locale}
             onChange={handleLocaleChange}
             className="w-full appearance-none rounded-full border border-white/20 bg-white/10 px-2.5 py-1.5 text-xs font-medium text-white outline-none backdrop-blur-sm"
           >

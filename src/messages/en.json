@@ -21,6 +21,13 @@
       "dashboard": "Dashboard"
     }
   },
+  "booking": {
+    "title": "Book Appointment",
+    "subtitle": "Choose your preferred date and time",
+    "selectDate": "Select date",
+    "selectTime": "Select time",
+    "selectedSlot": "Selected slot"
+  },
   "chat":{
     "placeholder": "Type your message...",
     "send": "Send",
