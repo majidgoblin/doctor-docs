@@ -28,6 +28,42 @@
     "selectTime": "انتخاب ساعت",
     "selectedSlot": "زمان انتخاب‌شده"
   },
+  "bookingManagement": {
+    "eyebrow": "مدیریت حضور",
+    "title": "مدیریت روز و ساعت حضور",
+    "description": "روزهای حضور خود را انتخاب کنید و ساعت کاری را برای آن‌ها مشخص کنید.",
+    "calendarTitle": "روزهای حضور",
+    "calendarDescription": "یک یا چند روز را از تقویم انتخاب کنید.",
+    "hoursTitle": "ساعت حضور",
+    "hoursDescription": "این ساعت برای تمام روزهای انتخاب‌شده ثبت می‌شود.",
+    "sameHours": "ساعت حضور در همه روزها یکسان است",
+    "separateHours": "برای هر روز ساعت جداگانه تعیین شود",
+    "from": "از ساعت",
+    "to": "تا ساعت",
+    "visitDuration": "مدت هر ویزیت",
+    "minutes": "دقیقه",
+    "saveSchedule": "ثبت برنامه",
+    "selectDayFirst": "ابتدا یک روز را انتخاب کنید",
+    "invalidTime": "ساعت پایان باید بعد از ساعت شروع باشد.",
+    "scheduleTitle": "برنامه‌های ثبت‌شده",
+    "days": "روز",
+    "empty": "هنوز برنامه حضوری ثبت نشده است.",
+    "remove": "حذف روز حضور",
+    "visitSlots": "نوبت",
+    "slotCount": "تعداد {count} نوبت از ساعت {start} تا {end}"
+  },
+  "dashboard": {
+    "sidebar": {
+      "menu": "منو",
+      "managementPanel": "پنل مدیریت",
+      "home": "خانه",
+      "messages": "پیام‌ها",
+      "createAppointment": "ایجاد نوبت",
+      "notifications": "مدیریت اعلان‌ها",
+      "appointments": "لیست نوبت‌ها",
+      "people": "مدیریت افراد"
+    }
+  },
   "chat": {
     "placeholder": "پیام خود را بنویسید...",
     "send": "ارسال",

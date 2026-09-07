@@ -28,6 +28,42 @@
     "selectTime": "Select time",
     "selectedSlot": "Selected slot"
   },
+  "bookingManagement": {
+    "eyebrow": "Availability management",
+    "title": "Manage attendance hours",
+    "description": "Choose the days you are available and define your working hours.",
+    "calendarTitle": "Attendance days",
+    "calendarDescription": "Select one or more days from the calendar.",
+    "hoursTitle": "Working hours",
+    "hoursDescription": "These hours will be applied to all selected days.",
+    "sameHours": "Use the same hours for every selected day",
+    "separateHours": "Set different hours for each day",
+    "from": "From",
+    "to": "To",
+    "visitDuration": "Visit duration",
+    "minutes": "minutes",
+    "saveSchedule": "Save schedule",
+    "selectDayFirst": "Select a day first",
+    "invalidTime": "End time must be later than start time.",
+    "scheduleTitle": "Saved attendance",
+    "days": "days",
+    "empty": "No attendance schedule has been added yet.",
+    "remove": "Remove attendance day",
+    "visitSlots": "visit slots",
+    "slotCount": "{count} appointments from {start} to {end}"
+  },
+  "dashboard": {
+    "sidebar": {
+      "menu": "Menu",
+      "managementPanel": "Management panel",
+      "home": "Home",
+      "messages": "Messages",
+      "createAppointment": "Create appointment",
+      "notifications": "Notifications",
+      "appointments": "Appointments",
+      "people": "People"
+    }
+  },
   "chat":{
     "placeholder": "Type your message...",
     "send": "Send",

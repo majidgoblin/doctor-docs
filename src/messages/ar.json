@@ -28,6 +28,42 @@
     "selectTime": "اختر الوقت",
     "selectedSlot": "الموعد المحدد"
   },
+  "bookingManagement": {
+    "eyebrow": "إدارة التواجد",
+    "title": "إدارة أيام وساعات التواجد",
+    "description": "اختر أيام تواجدك وحدد ساعات العمل الخاصة بها.",
+    "calendarTitle": "أيام التواجد",
+    "calendarDescription": "اختر يوماً واحداً أو عدة أيام من التقويم.",
+    "hoursTitle": "ساعات العمل",
+    "hoursDescription": "سيتم تطبيق هذه الساعات على جميع الأيام المختارة.",
+    "sameHours": "استخدم نفس الساعات لكل يوم مختار",
+    "separateHours": "حدد ساعات مختلفة لكل يوم",
+    "from": "من الساعة",
+    "to": "إلى الساعة",
+    "visitDuration": "مدة الزيارة",
+    "minutes": "دقيقة",
+    "saveSchedule": "حفظ الجدول",
+    "selectDayFirst": "اختر يوماً أولاً",
+    "invalidTime": "يجب أن يكون وقت الانتهاء بعد وقت البدء.",
+    "scheduleTitle": "التواجد المحفوظ",
+    "days": "أيام",
+    "empty": "لم تتم إضافة جدول تواجد بعد.",
+    "remove": "حذف يوم التواجد",
+    "visitSlots": "مواعيد الزيارة",
+    "slotCount": "{count} موعداً من الساعة {start} إلى {end}"
+  },
+  "dashboard": {
+    "sidebar": {
+      "menu": "القائمة",
+      "managementPanel": "لوحة الإدارة",
+      "home": "الرئيسية",
+      "messages": "الرسائل",
+      "createAppointment": "إنشاء موعد",
+      "notifications": "إدارة الإشعارات",
+      "appointments": "قائمة المواعيد",
+      "people": "إدارة الأشخاص"
+    }
+  },
   "chat": {
     "placeholder": "اكتب رسالتك...",
     "send": "إرسال",

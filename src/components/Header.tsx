@@ -14,6 +14,10 @@ export default function Header() {
   const pathname = usePathname();
   const router = useRouter();
 
+  if (pathname === '/dashboard' || pathname.startsWith('/dashboard/')) {
+    return null;
+  }
+
   const handleLocaleChange = (event: React.ChangeEvent<HTMLSelectElement>) => {
     const nextLocale = event.target.value;
 

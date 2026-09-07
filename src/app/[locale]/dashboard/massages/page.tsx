@@ -13,28 +13,40 @@ const messages = [
   {
     id: 1,
     name: "علی رضایی",
-    message: "سلام، برای نوبت فردا مزاحم شدم.",
+    message: {
+      fa: "سلام، برای نوبت فردا مزاحم شدم.",
+      en: "Hello, I’m contacting you about tomorrow’s appointment.",
+    },
     time: "14:32",
     unread: 2,
   },
   {
     id: 2,
     name: "سارا محمدی",
-    message: "ممنون از پاسخگویی شما",
+    message: {
+      fa: "ممنون از پاسخگویی شما",
+      en: "Thank you for your response.",
+    },
     time: "12:45",
     unread: 0,
   },
   {
     id: 3,
     name: "محمد احمدی",
-    message: "آیا امکان تغییر زمان نوبت وجود دارد؟",
+    message: {
+      fa: "آیا امکان تغییر زمان نوبت وجود دارد؟",
+      en: "Is it possible to change the appointment time?",
+    },
     time: "10:21",
     unread: 1,
   },
   {
     id: 4,
     name: "نگار کریمی",
-    message: "سلام وقت بخیر",
+    message: {
+      fa: "سلام وقت بخیر",
+      en: "Hello, have a good day.",
+    },
     time: "دیروز",
     unread: 0,
   },
@@ -42,11 +54,23 @@ const messages = [
 
 const MessagesPage = () => {
   const [search, setSearch] = useState("");
-const params = useParams();
+  const params = useParams();
 
-const locale = params.locale as string;
+  const locale = params.locale as string;
+  const isPersian = locale === "fa";
+  const t = isPersian
+    ? {
+        title: "پیام‌ها",
+        search: "جستجوی پیام‌ها...",
+        empty: "پیامی پیدا نشد",
+      }
+    : {
+        title: "Messages",
+        search: "Search messages...",
+        empty: "No messages found",
+      };
   const filteredMessages = messages.filter((item) =>
-    item.name.includes(search)
+    item.name.includes(search) || item.message[isPersian ? "fa" : "en"].includes(search)
   );
 
   return (
@@ -69,7 +93,7 @@ const locale = params.locale as string;
         </Link>
 
         <h1 className="mr-3 text-lg font-bold text-secondary">
-          پیام ها
+          {t.title}
         </h1>
       </header>
 
@@ -87,7 +111,7 @@ const locale = params.locale as string;
           <input
             value={search}
             onChange={(e) => setSearch(e.target.value)}
-            placeholder="جستجوی پیام ها..."
+            placeholder={t.search}
             className="
               w-full
               h-12
@@ -157,7 +181,7 @@ const locale = params.locale as string;
 
                 <div className="flex items-center justify-between gap-2 mt-1">
                   <p className="text-sm text-dark truncate">
-                    {item.message}
+                    {item.message[isPersian ? "fa" : "en"]}
                   </p>
 
                   {item.unread > 0 && (
@@ -187,7 +211,7 @@ const locale = params.locale as string;
 
           {filteredMessages.length === 0 && (
             <div className="p-10 text-center text-dark">
-              پیامی پیدا نشد
+              {t.empty}
             </div>
           )}
         </div>

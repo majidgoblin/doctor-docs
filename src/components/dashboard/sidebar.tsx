@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useLocale } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import {
   Bell,
   CalendarPlus,
@@ -18,20 +18,24 @@ import { useState } from "react";
 interface DashboardSidebarProps {
   open: boolean;
   onClose: () => void;
+  persistent?: boolean;
 }
 
 const DashboardSidebar = ({
   open,
   onClose,
+  persistent = false,
 }: DashboardSidebarProps) => {
   const pathname = usePathname();
   const locale = useLocale();
+  const t = useTranslations("dashboard.sidebar");
+  const isEnglish = locale === "en";
 
   const [notificationOpen, setNotificationOpen] = useState(true);
 
-  const dashboardPath = `/${locale}/dashboard`;
+  const dashboardPath = `/${locale}`;
   const messagesPath = `/${locale}/dashboard/massages`;
-  const createAppointmentPath = `/${locale}/dashboard/appointments/create`;
+  const createAppointmentPath = `/${locale}/dashboard/booking`;
   const appointmentsPath = `/${locale}/dashboard/appointments`;
   const peoplePath = `/${locale}/dashboard/people`;
 
@@ -42,7 +46,7 @@ const DashboardSidebar = ({
   return (
     <>
       {/* Overlay */}
-      {open && (
+      {open && !persistent && (
         <div
           onClick={onClose}
           className="fixed inset-0 z-40 bg-black/40"
@@ -52,10 +56,11 @@ const DashboardSidebar = ({
       {/* Sidebar */}
       <aside
         className={`
-          fixed top-0 right-0 z-50 h-full w-[290px]
+          fixed top-0 z-50 h-full w-72.5
           bg-white shadow-2xl
           transition-transform duration-300 ease-in-out
-          ${open ? "translate-x-0" : "translate-x-full"}
+          ${isEnglish ? "left-0" : "right-0"}
+          ${open || persistent ? "translate-x-0" : isEnglish ? "-translate-x-full" : "translate-x-full"}
         `}
       >
         {/* Header */}
@@ -69,11 +74,11 @@ const DashboardSidebar = ({
 
             <div>
               <p className="font-bold text-secondary">
-                منو
+                {t("menu")}
               </p>
 
               <p className="text-xs text-dark">
-                پنل مدیریت
+                {t("managementPanel")}
               </p>
             </div>
           </div>
@@ -109,7 +114,7 @@ const DashboardSidebar = ({
             <Home size={21} />
 
             <span className="font-medium">
-              خانه
+              {t("home")}
             </span>
           </Link>
 
@@ -130,7 +135,7 @@ const DashboardSidebar = ({
             <MessageCircle size={21} />
 
             <span className="font-medium">
-              پیام ها
+              {t("messages")}
             </span>
           </Link>
 
@@ -151,7 +156,7 @@ const DashboardSidebar = ({
             <CalendarPlus size={21} />
 
             <span className="font-medium">
-              ایجاد نوبت
+              {t("createAppointment")}
             </span>
           </Link>
 
@@ -172,7 +177,7 @@ const DashboardSidebar = ({
                 <Bell size={21} />
 
                 <span className="font-medium">
-                  مدیریت اعلان ها
+                  {t("notifications")}
                 </span>
               </div>
 
@@ -205,7 +210,7 @@ const DashboardSidebar = ({
                   <CalendarPlus size={17} />
 
                   <span>
-                    ایجاد نوبت
+                    {t("createAppointment")}
                   </span>
                 </Link>
 
@@ -227,7 +232,7 @@ const DashboardSidebar = ({
                   <CalendarDays size={17} />
 
                   <span>
-                    لیست نوبت ها
+                    {t("appointments")}
                   </span>
                 </Link>
 
@@ -249,7 +254,7 @@ const DashboardSidebar = ({
                   <Users size={17} />
 
                   <span>
-                    مدیریت افراد
+                    {t("people")}
                   </span>
                 </Link>
               </div>
