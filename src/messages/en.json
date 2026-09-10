@@ -64,6 +64,23 @@
       "people": "People"
     }
   },
+  "patients": {
+    "eyebrow": "Patient records",
+    "title": "Patients",
+    "search": "Search patients...",
+    "empty": "No patients found",
+    "back": "Back",
+    "notFound": "Patient not found",
+    "nationalId": "National ID",
+    "phone": "Phone",
+    "surgeryHistory": "Surgical history",
+    "bookings": "Completed bookings",
+    "medicalSummary": "Medical record summary",
+    "illness": "Condition description",
+    "medications": "Medications received",
+    "openChat": "Open chat",
+    "documents": "Medical documents"
+  },
   "chat":{
     "placeholder": "Type your message...",
     "send": "Send",

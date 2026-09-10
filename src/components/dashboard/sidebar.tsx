@@ -37,7 +37,7 @@ const DashboardSidebar = ({
   const messagesPath = `/${locale}/dashboard/massages`;
   const createAppointmentPath = `/${locale}/dashboard/booking`;
   const appointmentsPath = `/${locale}/dashboard/appointments`;
-  const peoplePath = `/${locale}/dashboard/people`;
+  const peoplePath = `/${locale}/dashboard/patient`;
 
   const isActive = (path: string) => {
     return pathname === path;

@@ -64,6 +64,23 @@
       "people": "مدیریت افراد"
     }
   },
+  "patients": {
+    "eyebrow": "پرونده بیماران",
+    "title": "بیماران",
+    "search": "جستجوی بیمار...",
+    "empty": "بیماری پیدا نشد",
+    "back": "بازگشت",
+    "notFound": "بیمار پیدا نشد",
+    "nationalId": "شماره ملی",
+    "phone": "تلفن",
+    "surgeryHistory": "سابقه عمل جراحی",
+    "bookings": "رزروهای انجام‌شده",
+    "medicalSummary": "خلاصه پرونده پزشکی",
+    "illness": "شرح بیماری",
+    "medications": "داروهای دریافت‌شده",
+    "openChat": "رفتن به صفحه چت",
+    "documents": "اسناد پزشکی"
+  },
   "chat": {
     "placeholder": "پیام خود را بنویسید...",
     "send": "ارسال",
